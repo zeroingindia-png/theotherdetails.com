@@ -1278,7 +1278,7 @@ dialog.ac{--bg:var(--paper);--card:#fffdf9;--sub:var(--ink-2);--fill:var(--paper
 .mag-door{display:grid;gap:28px;align-items:center}@media(min-width:760px){.mag-door{grid-template-columns:minmax(0,300px) 1fr;gap:64px}}.mag-door p{max-width:44ch;margin:16px 0 0}.mag-cv{position:relative;display:block;max-width:300px;border-radius:6px;overflow:hidden;box-shadow:0 34px 60px -36px rgba(36,33,29,.75)}.mag-cv img{display:block;width:100%;height:auto}.mag-cv .tod-lg{position:absolute;left:18px;right:18px;top:20px;width:calc(100% - 36px)}
 html{-webkit-tap-highlight-color:rgba(36,33,29,.07)}
 </style>
-<style>.th{position:absolute;z-index:30;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px clamp(18px,4vw,56px)}.th-l img{width:min(210px,46vw);height:auto;display:block}.th nav,.tf nav{display:flex;flex-wrap:wrap;gap:8px 22px}.th a{color:inherit;text-decoration:none;font-weight:500}.th nav a{padding:10px 0}.th nav a:hover,.tf a:hover{text-decoration:underline;text-underline-offset:5px}body{padding-top:76px}.th{color:#24211d}@media(max-width:700px){.th nav a:nth-child(n+3){display:none}.th nav{gap:16px}}.tf{background:#1b1511;color:#e9e1d3;padding:clamp(48px,7vw,96px) clamp(18px,4vw,56px)}.tf>img{width:min(560px,100%);height:auto}.tf p{max-width:44ch;line-height:1.55}.tf-r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;margin:34px 0;padding-top:28px;border-top:1px solid rgba(233,225,211,.2)}.tf a{color:inherit;text-decoration:none}.tf nav a{padding:8px 0}.tf-z{display:flex;align-items:center;gap:12px;font-weight:600}.tf-s{font-size:.86rem;opacity:.7}.wm,.watermark,.stamp{display:none}</style><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head>
+<style>.th{position:absolute;z-index:30;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px clamp(18px,4vw,56px)}.th-l img{width:min(210px,46vw);height:auto;display:block}.th nav,.tf nav{display:flex;flex-wrap:wrap;gap:8px 22px}.th a{color:inherit;text-decoration:none;font-weight:500}.th nav a{padding:10px 0}.th nav a:hover,.tf a:hover{text-decoration:underline;text-underline-offset:5px}body{padding-top:76px}.th{color:#24211d}@media(max-width:700px){.th{flex-wrap:wrap;gap:4px 20px;padding-block:16px 6px}.th nav{width:100%;justify-content:space-between;gap:0}body{padding-top:102px}}.tf{background:#1b1511;color:#e9e1d3;padding:clamp(48px,7vw,96px) clamp(18px,4vw,56px)}.tf>img{display:block;width:min(560px,100%);height:auto;margin:0 0 26px}.ambient{display:none!important}.tf p{margin:0;max-width:44ch;line-height:1.55}.tf-r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;margin:34px 0;padding-top:28px;border-top:1px solid rgba(233,225,211,.2)}.tf a{color:inherit;text-decoration:none}.tf nav a{padding:8px 0}.tf-z{display:flex;align-items:center;gap:12px;font-weight:600}.tf-s{font-size:.86rem;opacity:.7}.wm,.watermark,.stamp{display:none}.tnext{display:grid;grid-template-columns:minmax(110px,220px) 1fr;gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(40px,6vw,84px) clamp(18px,4vw,56px);background:#ece4d6;color:#1b1511;text-decoration:none!important;border:0!important}.tnext img{width:100%;height:auto;border-radius:3px;box-shadow:0 24px 40px -26px rgba(27,21,17,.8)}.tnext small{display:block;font-size:1rem;color:#6a6154}.tnext b{display:block;font:italic 400 clamp(1.9rem,4.4vw,3.6rem)/1.04 "Instrument Serif",Georgia,serif;margin:4px 0 10px}.tnext em{font-style:normal;display:block;max-width:46ch;line-height:1.5}.tnext:hover b{color:#a92c22}@media(max-width:560px){.tnext em{display:none}}</style><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head>
 <body>
 <div class="ambient" aria-hidden="true">
   <span class="amb-glow g1"></span><span class="amb-glow g2"></span>
@@ -1286,31 +1286,7 @@ html{-webkit-tap-highlight-color:rgba(36,33,29,.07)}
   <span class="amb-lane l1"></span><span class="amb-lane l2"></span>
   <span class="amb-awning"></span>
 </div>
-<header class="th"><a class="th-l" href="//" aria-label="The Other Details, front page"><img src="/img/tod-ink.webp" alt="The Other Details" width="1200" height="185"></a><nav aria-label="Main"><a href="//">Issues</a><a href="/lab/">Studies</a><a href="/counts">Crafts, counted</a><a href="https://zeroingnow.com/letter/">The letter</a></nav></header>
-
-<div class="overlay" id="overlay" hidden>
-  <div class="overlay-top">
-    <span class="mark"><svg class="logo" viewBox="0 0 1373 1002" aria-hidden="true"><path fill-rule="evenodd" d="M365.7 1000.9C243.6 990.8 133.8 925.9 66.5 824.0C29.7 768.4 8.5 707.8 1.9 639.5C0.2 621.9 0.4 583.4 2.4 565.0C4.0 549.5 7.6 527.7 10.8 513.9L12.5 506.5L160.1 506.2L307.7 506.0L438.6 374.2C510.6 301.8 598.7 213.0 634.5 177.0C706.4 104.6 710.1 100.9 727.9 86.8C782.0 43.5 849.4 14.4 918.5 4.6C954.1 -0.5 996.7 -0.5 1032.5 4.6C1089.1 12.6 1147.6 35.0 1196.0 67.3C1273.8 119.3 1331.4 197.8 1356.9 287.0C1377.2 357.8 1377.9 428.2 1359.2 501.5L1357.4 508.5L1205.2 509.0L1053.0 509.5L871.3 692.6C771.3 793.4 682.5 882.5 674.0 890.6C641.3 921.8 611.0 942.9 571.5 962.1C525.8 984.3 480.5 996.6 428.5 1001.0C414.7 1002.1 380.1 1002.1 365.7 1000.9ZM423.0 732.6C448.8 727.0 468.8 716.4 489.2 697.4C495.0 692.0 539.6 647.5 588.2 598.5L676.5 509.5L493.0 509.2L309.6 509.0L304.7 513.7C302.0 516.4 297.0 522.2 293.6 526.8C268.8 559.7 261.2 604.2 273.6 643.5C283.3 674.0 305.1 701.3 332.7 717.4C345.8 725.0 362.5 730.9 378.5 733.6C388.8 735.3 412.9 734.8 423.0 732.6ZM1057.0 500.3C1079.9 475.2 1092.8 436.0 1089.1 402.5C1082.6 344.7 1044.4 301.1 987.6 286.9C975.7 283.9 951.5 283.2 937.9 285.5C918.9 288.7 899.0 296.8 883.2 308.0C878.5 311.3 860.6 328.6 832.8 356.8C809.0 380.8 765.9 424.2 737.1 453.2L684.5 506.0L868.2 506.0L1051.8 506.0L1057.0 500.3Z"/></svg><span>Zeroing</span></span>
-    <button class="menu-btn" id="menu-close" type="button" style="display:inline-flex">Close</button>
-  </div>
-  <nav aria-label="Main">
-    <!--app--><a href="https://zeroingnow.com/app/">Open the app</a><!--/app-->
-    <a href="https://zeroingnow.com/community">Our brands</a>
-    <a href="https://zeroingnow.com/standards">The Zeroing standard</a>
-    <a href="https://zeroingnow.com/take-part">Take part</a>
-    <a href="https://zeroingnow.com/explore">Explore: shelves and brands</a>
-    <a href="https://zeroingnow.com/shop">Shop the brands</a>
-    <a href="https://zeroingnow.com/independent-society">Podcast: Independent Society</a>
-    <a href="https://theotherdetails.com/">Magazine: The Other Details</a>
-    <a href="https://theotherdetails.com/lab/">Research: the lab</a>
-    <a href="https://zeroingnow.com/get-boot">Boot: check before you buy</a>
-    <a href="https://zeroingnow.com/journal/">Journal</a>
-    <a href="https://zeroingnow.com/sell">Sell on Zeroing</a>
-    <a href="https://zeroingnow.com/join">Join</a>
-    <a href="https://zeroingnow.com/contact">Contact</a>
-  </nav>
-  <a class="pill solid" href="https://zeroingnow.com/join" style="align-self:flex-start;margin-top:auto">Apply to join Zeroing</a>
-</div>
+<header class="th"><a class="th-l" href="/" aria-label="The Other Details, front page"><img src="/img/tod-ink.webp" alt="The Other Details" width="1200" height="185"></a><nav aria-label="Main"><a href="/#issues">Issues</a><a href="/lab/">Studies</a><a href="/counts">Crafts</a><a href="/#letter">Letter</a></nav></header>
 
 <main>
 <style>
@@ -1349,7 +1325,8 @@ html{-webkit-tap-highlight-color:rgba(36,33,29,.07)}
 .mg-pack{display:grid;gap:22px;margin:34px 0 0}@media(min-width:760px){.mg-pack{grid-template-columns:1fr 1fr}}.mg-pack>div{border-radius:22px;padding:clamp(24px,4vw,40px);min-height:340px}.mg-pack .fr{background:var(--sindoor);color:#fff6ec}.mg-pack .bk{background:#fffdf8;box-shadow:0 24px 50px -34px rgba(36,33,29,.5)}.mg-pack h3{margin:0 0 18px;font:400 2rem/1.1 var(--s)}.mg-pack ul{list-style:none;margin:0;padding:0}.mg-pack li{padding:13px 0;border-top:1px solid currentColor;border-color:color-mix(in srgb,currentColor 24%,transparent);line-height:1.45}.mg-pack li b{display:block;font-weight:600;font-size:1.1rem}
 .mg-hex{display:flex;flex-wrap:wrap;gap:18px;margin:26px 0 0}.mg-hex span{width:128px;height:112px;display:grid;place-items:center;text-align:center;color:#fff;background:#a92c22;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);font:600 1rem/1.15 var(--font-display)}
 
-.mg svg .t{fill:#2f7f78}.mg svg text.lb,.mgv svg text.sm{font-family:var(--font);font-size:19px}.mg-key{margin:12px 0 0!important;font-size:.95rem;color:var(--ink-2)}@media(min-width:820px){.mg svg text.lb,.mgv svg text.sm{font-size:15px}}</style>
+.mg svg .t{fill:#2f7f78}.mg svg text.lb,.mgv svg text.sm{font-family:var(--font);font-size:19px}.mg-key{margin:12px 0 0!important;font-size:.95rem;color:var(--ink-2)}@media(min-width:820px){.mg svg text.lb,.mgv svg text.sm{font-size:15px}}.mg-past{display:block;text-decoration:none!important;color:inherit}.mg-past img{width:100%;height:auto;aspect-ratio:10/13;object-fit:cover;border-radius:4px;margin-bottom:12px}.mg-past b{display:block;font:italic 400 1.45rem/1.12 var(--font-serif)}.mg-past span{display:block;color:var(--ink-2);font-size:.95rem;margin-top:3px}
+</style>
 <article class="mg" id="top">
   <header class="mg-cover"><img src="/img/six-cover.webp" alt="A traffic jam in an Indian city, green and yellow autos packed between cars and scooters" width="1200" height="1560" fetchpriority="high">
     <div class="mg-mast"><p><img class="tod-lg" src="/img/tod-white.webp" alt="The Other Details" width="1200" height="185"></p><span>Issue 2 · December 2026 · published by Zeroing</span></div>
@@ -1384,7 +1361,7 @@ html{-webkit-tap-highlight-color:rgba(36,33,29,.07)}
 
   <section class="mg-end" id="write"><div><h2>Seen a number that looks wrong?</h2><p>Send it to us with where you saw it. We will trace it, and tell you what we find.</p><div class="mg-row"><a class="pill solid" href="mailto:contact@zeroingnow.com?subject=Check%20this%20number">Send a number</a><a class="pill line" href="https://theotherdetails.com/">All issues</a></div>
     <p class="mg-imp">The Other Details is published by Zeroing, run by Zero India. Free to read. Numbers belong to the sources beside them. When a brand is ours or works with us, the page says so.</p></div></section>
-</article>
+<a class="tnext" href="/issue-4"><img src="/img/packet-spice.webp" alt="" loading="lazy" width="1200" height="1560"><span><small>Read next, issue 4</small><b>Turn the packet over</b><em>What the front of a packet can say, what the back has to, five words with a legal meaning, and the doctor who took three letters off a carton.</em></span></a></article>
 <script>(()=>{const r=document.getElementById("g1"),o=document.getElementById("g1o"),a=document.getElementById("g1a"),R=229;r.oninput=()=>{o.textContent="₹"+r.value};r.onchange=()=>{const d=r.value-R;a.innerHTML=(Math.abs(d)<=15?"Close. ":d<0?"More than that. ":"Less than that. ")+"The branded strip in our study was <b>₹229</b>, about twelve times the price."}})()</script>
 
   <footer class="tf"><img src="/img/tod-white.webp" alt="The Other Details" width="1200" height="185" loading="lazy"><p>A magazine about the things around us, who makes them, and what the page doesn't say. Free to read.</p>
