@@ -1,7 +1,7 @@
 {
  "title": "Indian crafts, counted",
  "by": "The Other Details, Zeroing",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "crafts": [
   {
    "id": "toda",
@@ -122,6 +122,16 @@
    "source": "Deccan Herald",
    "year": 2023,
    "source_url": "https://www.deccanherald.com/specials/a-tapestry-of-tradition-2641803"
+  },
+  {
+   "id": "longpi",
+   "craft": "Longpi black pottery",
+   "craft_hi": "लोंगपी की काली मिट्टी के बर्तन",
+   "place": "Ukhrul, Manipur",
+   "what_is_known": "30 potters in Nungbi Khullen in 2023, most of them between 18 and 35. At the end of 2014 there were five.",
+   "source": "EastMojo",
+   "year": 2023,
+   "source_url": "https://www.eastmojo.com/manipur/2023/02/12/how-nungbi-khullen-youth-revived-manipurs-traditional-black-pottery/"
   },
   {
    "id": "pattamadai",

@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Other Details//EN
+BEGIN:VEVENT
+UID:issue-6@theotherdetails.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:The Other Details: What is it cooked in?
+URL:https://theotherdetails.com/issue-6
+END:VEVENT
+END:VCALENDAR
