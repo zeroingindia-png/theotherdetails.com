@@ -1112,6 +1112,11 @@ img[src*="logo-syzygy-living"]{--s:1.000;--k:0.755}
 
 .jlist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 4vw, 56px) clamp(20px, 3vw, 40px); max-width: var(--wrap); }
 .jcard { display: grid; gap: 10px; text-decoration: none; }
+.jmore { max-width: var(--wrap); width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 32px clamp(20px, 3vw, 40px); }
+.jmore h2 { font-size: clamp(1.25rem, 2.2vw, 1.6rem); margin: 0 0 14px; }
+.jmore ul { list-style: none; margin: 0; padding: 0; }
+.jmore li a { display: block; padding: 12px 0; border-top: 1px solid var(--line, #d9d3c6); text-decoration: none; }
+.jmore li a:hover { text-decoration: underline; }
 .jfig { aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: var(--paper-2); }
 .jfig img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease); }
 .jfig-boot { display: grid; place-items: center; align-content: center; gap: 18px; background: var(--ink); }
@@ -1319,6 +1324,7 @@ html{-webkit-tap-highlight-color:rgba(36,33,29,.07)}
 #things{padding-top:26px}
 }
 @media (max-width:760px) and (prefers-reduced-motion:no-preference){.hf-who[open] .hf-tag{animation:hf-tag .42s cubic-bezier(.2,.8,.2,1)}@keyframes hf-tag{from{transform:translateY(26px);opacity:0}}}
+.tbl{width:100%;max-width:36rem;border-collapse:collapse;margin:1.4em 0;font-variant-numeric:tabular-nums}.tbl th,.tbl td{text-align:left;padding:12px 14px 12px 0;border-top:1px solid var(--line);vertical-align:top}.tbl thead th{font-weight:600;border-top:0}
 </style>
 <style>.mg .mg-mast img{display:none}.tnext em{font:400 1.08rem/1.45 "Anek Latin",TA,sans-serif!important}.mg .mg-cover .mg-mast{padding-top:clamp(20px,4vh,40px)}.th{position:absolute;z-index:30;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px clamp(18px,4vw,56px)}.th-l img{width:min(210px,46vw);height:auto;display:block}.th nav,.tf nav{display:flex;flex-wrap:wrap;gap:8px 22px}.th a{color:inherit;text-decoration:none;font-weight:500}.th nav a{padding:10px 0}.th nav a:hover,.tf a:hover{text-decoration:underline;text-underline-offset:5px}body{padding-top:76px}.th{color:#24211d}@media(max-width:700px){.th{flex-wrap:wrap;gap:4px 20px;padding-block:16px 6px}.th nav{width:100%;justify-content:space-between;gap:0}body{padding-top:102px}}.tf{background:#1b1511;color:#e9e1d3;padding:clamp(48px,7vw,96px) clamp(18px,4vw,56px)}.tf>img{display:block;width:min(560px,100%);height:auto;margin:0 0 26px}.ambient{display:none!important}.tf p{margin:0;max-width:44ch;line-height:1.55}.tf-r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;margin:34px 0;padding-top:28px;border-top:1px solid rgba(233,225,211,.2)}.tf a{color:inherit;text-decoration:none}.tf nav a{padding:8px 0}.tf-z{display:flex;align-items:center;gap:12px;font-weight:600}.tf-s{font-size:.86rem;opacity:.7}.wm,.watermark,.stamp{display:none}.tnext{display:grid;grid-template-columns:minmax(110px,220px) 1fr;gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(40px,6vw,84px) clamp(18px,4vw,56px);background:#ece4d6;color:#1b1511;text-decoration:none!important;border:0!important}.tnext img{width:100%;height:auto;border-radius:3px;box-shadow:0 24px 40px -26px rgba(27,21,17,.8)}.tnext small{display:block;font-size:1rem;color:#6a6154}.tnext b{display:block;font:italic 400 clamp(1.9rem,4.4vw,3.6rem)/1.04 TS,Georgia,serif;margin:4px 0 10px}.tnext em{font-style:normal;display:block;max-width:46ch;line-height:1.5}.tnext:hover b{color:#a92c22}@media(max-width:560px){.tnext em{display:none}}</style><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>@font-face{font-family:TS;font-weight:400;src:url(/lab/fonts/GeneralSans-Semibold.woff2) format("woff2");font-display:swap;size-adjust:80%}@font-face{font-family:TS;font-weight:400;font-style:italic;src:url(/lab/fonts/Gambetta-MediumItalic.woff2) format("woff2");font-display:swap;size-adjust:90%}@font-face{font-family:TA;font-weight:100 800;src:url(/fonts/anek-latin-wght.woff2) format("woff2");font-display:swap}.takes li{font:500 1.24rem/1.45 "Anek Latin",TA,sans-serif!important}</style></head>
 <body>
@@ -1381,6 +1387,11 @@ html{-webkit-tap-highlight-color:rgba(36,33,29,.07)}
 @media(max-width:899px){.mg-pot{top:62px}}.mg-wipe .mg-btns{display:flex;flex-wrap:wrap;gap:10px}
 .mg-steps li{opacity:.62}.mg-rub,.mg-rub canvas{touch-action:pan-y}.mg-srcs{list-style:none;margin:0;padding:0}.mg-srcs li{border-top:1px solid var(--line);padding:0;font-size:.98rem;display:flex;flex-wrap:wrap;gap:0 10px;align-items:center}.mg-srcs a{display:inline-flex;align-items:center;min-height:44px}.mg-words summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.mg-film{padding-bottom:18px}
 .mg-words summary::after{content:"+";margin-left:10px;color:var(--sindoor);font-size:1.3em}.mg-words[open] summary::after{content:"\2212"}
+/* issue 7: the painted board, the table. issue 8: the vat, the walls */
+.mg-board{background:#fffdf6;border-radius:6px}.mg-board canvas{cursor:crosshair}.mg-t{width:100%;max-width:34rem;border-collapse:collapse;margin:28px 0 0;font-size:1.08rem;font-variant-numeric:tabular-nums}.mg-t caption{text-align:left;font-weight:600;padding:0 0 10px}.mg-t th,.mg-t td{text-align:left;padding:12px 10px 12px 0;border-top:1px solid var(--line);font-weight:400}.mg-t thead th{font-weight:600}
+.mg-vat{max-width:calc(38rem + 2*var(--edge));margin:0 auto;padding:0 var(--edge) clamp(44px,7vw,80px)}.mg-vat svg{display:block;width:100%;height:auto}.mg-vat svg text{font-size:20px}.mg-vat .mg-say{min-height:3.2em;margin:16px 0 0;font-size:1.14rem}.mg-vat .mg-btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.mg-vat button:disabled{opacity:.4;cursor:default}.mg-sw i{display:inline-block;width:20px;height:20px;border-radius:50%;border:1px solid rgba(36,33,29,.4);vertical-align:-4px;margin-right:8px}.mg-li{margin:1em 0 0;padding-left:1.2em;font-size:1.14rem;line-height:1.6}.mg-li li{margin:.35em 0}
+.mg .mg-board canvas{touch-action:none}
+@media(min-width:900px){.mg-cover.mg-r .mg-mast{margin-left:43%}.mg-cover.mg-r>picture::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,10,.5),rgba(20,14,10,0) 46%)}}
 </style>
 <article class="mg" id="top">
   <header class="mg-cover"><img src="/img/go-cover.webp" alt="An empty white beach in the Andamans, bare branches overhead, green water going to blue" width="1200" height="1560" fetchpriority="high">
@@ -1463,13 +1474,13 @@ html{-webkit-tap-highlight-color:rgba(36,33,29,.07)}
     var up = document.createElement('a'); up.className = 'to-top'; up.href = '#top'; up.setAttribute('aria-label', 'Back to top'); up.innerHTML = '<span aria-hidden="true">\u2191</span>';
     up.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' }); var f = document.querySelector('.mark'); if (f) f.focus({ preventScroll: true }); });
     document.body.appendChild(bar); document.body.appendChild(up);
-    var ticking = false;
+    var ticking = false, lastY = 0;
     var paint = function () {
       ticking = false;
       var max = document.documentElement.scrollHeight - window.innerHeight;
       var r = max > 0 ? Math.min(1, window.scrollY / max) : 0;
       bar.style.transform = 'scaleX(' + r + ')';
-      up.classList.toggle('show', window.scrollY > window.innerHeight * 1.5);
+      var y = window.scrollY; if (Math.abs(y - lastY) > 6 || y >= max - 40) { up.classList.toggle('show', y > window.innerHeight * 1.5 && (y < lastY || y >= max - 40)); lastY = y; }   // it shows when you turn back up, or at the end, so it never sits on the words you are reading
     };
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }, { passive: true });
     window.addEventListener('resize', paint); paint();
